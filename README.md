@@ -32,3 +32,8 @@ Press `Ctrl+C` to stop the animation. The video path, output width, character ra
 ## Troubleshooting
 
 The script exits with an error if the video is missing, cannot be opened, or contains no readable frames. Check that the MP4 is in the expected directory and can be decoded by OpenCV.
+
+## Recent updates
+
+- Added a setup guide and dependency list.
+- Clarified input validation and playback duration behavior.
