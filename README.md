@@ -27,7 +27,7 @@ Extract or clone the repository, make sure `farming_aura.mp4` is in the same dir
 python ascii.py
 ```
 
-Press `Ctrl+C` to stop the animation. The video path, output width, character ramp, and optional maximum duration can be adjusted near the top of `ascii.py`.
+Press `Ctrl+C` to stop the animation. The video path, output width, character ramp, and optional `MAX_DURATION` can be adjusted near the top of `ascii.py`. `MAX_DURATION` limits how many seconds of video are loaded; the current playback loop repeats those frames until you stop it with `Ctrl+C`.
 
 ## Troubleshooting
 
