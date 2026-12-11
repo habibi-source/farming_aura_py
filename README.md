@@ -7,7 +7,13 @@ Convert `farming_aura.mp4` into green ASCII frames and play them in the terminal
 - Python 3.9 or newer
 - OpenCV for Python (`opencv-python`)
 
-Install the dependency:
+Install the dependency from the included requirements file:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Alternatively, install OpenCV directly:
 
 ```bash
 python -m pip install opencv-python
