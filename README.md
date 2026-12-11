@@ -1,3 +1,28 @@
-to run this file
-1.extract the file
-2.run the file: python ascii.py
+# Farming Aura ASCII Animation
+
+Convert `farming_aura.mp4` into green ASCII frames and play them in the terminal.
+
+## Requirements
+
+- Python 3.9 or newer
+- OpenCV for Python (`opencv-python`)
+
+Install the dependency:
+
+```bash
+python -m pip install opencv-python
+```
+
+## Run
+
+Extract or clone the repository, make sure `farming_aura.mp4` is in the same directory as `ascii.py`, then run:
+
+```bash
+python ascii.py
+```
+
+Press `Ctrl+C` to stop the animation. The video path, output width, character ramp, and optional maximum duration can be adjusted near the top of `ascii.py`.
+
+## Troubleshooting
+
+The script exits with an error if the video is missing, cannot be opened, or contains no readable frames. Check that the MP4 is in the expected directory and can be decoded by OpenCV.
