@@ -27,6 +27,10 @@ def frame_to_ascii(frame):
 
 # ====== MAIN ======
 cap = cv2.VideoCapture(VIDEO_PATH)
+if not cap.isOpened():
+    print(f"[!] Tidak bisa membuka video: {VIDEO_PATH}", file=sys.stderr)
+    sys.exit(1)
+
 fps = cap.get(cv2.CAP_PROP_FPS) or 25
 interval = max(1, int(fps // fps))
 total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
@@ -48,6 +52,10 @@ while cap.isOpened() and len(ascii_frames) < max_frames:
     count += 1
 
 cap.release()
+
+if not ascii_frames:
+    print(f"[!] Tidak ada frame yang bisa dibaca dari video: {VIDEO_PATH}", file=sys.stderr)
+    sys.exit(1)
 
 # ====== TAMPILKAN SEBAGAI ANIMASI ======
 os.system('cls' if os.name == 'nt' else 'clear')
